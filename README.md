@@ -20,7 +20,9 @@ Robust Scaling uses the median and interquartile range (IQR) instead of mean and
 
 MaxAbs Scaling scales features by dividing each value by the maximum absolute value in the feature, resulting in a range between –1 and 1. This method is well-suited for data that is already centered around zero or for sparse datasets in which preserving zero entries is important.
 
+
 When Is Scaling Needed?
+
 
 Scaling is needed when:
 
@@ -34,6 +36,7 @@ PCA or SVD is applied, which is influenced by variance.
 
 Scaling is not needed for tree-based models because they split data based on thresholds and not on distances or gradients.
 
+
 Why Is Scaling Important?
 
 Prevents large features from dominating smaller ones
@@ -45,6 +48,7 @@ Accelerates convergence in gradient-descent models
 Enhances stability and reduces training time
 
 Ensures fair weight distribution among features
+
 
 Key Points to Remember
 
